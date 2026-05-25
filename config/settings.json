@@ -1,0 +1,39 @@
+{
+  "mobile_games": [
+    {"name": "Genshin Impact", "play_id": "com.miHoYo.GenshinImpact", "apple_id": "1517783697"},
+    {"name": "PUBG Mobile", "play_id": "com.tencent.ig", "apple_id": "1330123889"},
+    {"name": "Call of Duty: Mobile", "play_id": "com.activision.callofduty.shooter", "apple_id": "1287282214"},
+    {"name": "Clash of Clans", "play_id": "com.supercell.clashofclans", "apple_id": "529479190"},
+    {"name": "Clash Royale", "play_id": "com.supercell.clashroyale", "apple_id": "1053012308"},
+    {"name": "Brawl Stars", "play_id": "com.supercell.brawlstars", "apple_id": "1229016807"},
+    {"name": "Roblox", "play_id": "com.roblox.client", "apple_id": "431946152"},
+    {"name": "Candy Crush Saga", "play_id": "com.king.candycrushsaga", "apple_id": "553834731"},
+    {"name": "Among Us", "play_id": "com.innersloth.spacemafia", "apple_id": "1351168404"},
+    {"name": "Mobile Legends", "play_id": "com.mobile.legends", "apple_id": "1160056295"},
+    {"name": "Pokemon GO", "play_id": "com.nianticlabs.pokemongo", "apple_id": "1094591345"},
+    {"name": "Subway Surfers", "play_id": "com.kiloo.subwaysurf", "apple_id": "512939461"},
+    {"name": "Honkai: Star Rail", "play_id": "com.HoYoverse.hkrpgoversea", "apple_id": "1599719154"},
+    {"name": "Diablo Immortal", "play_id": "com.blizzard.diablo.immortal", "apple_id": "1492005122"},
+    {"name": "Stumble Guys", "play_id": "com.kitka.stumbleguys", "apple_id": "1634685498"},
+    {"name": "Monopoly GO!", "play_id": "com.scopely.monopolygo", "apple_id": "1621328561"},
+    {"name": "Royal Match", "play_id": "com.dreamgames.royalmatch", "apple_id": "1482155847"},
+    {"name": "AFK Journey", "play_id": "com.farlightgames.igame.gp", "apple_id": "6479896588"},
+    {"name": "Fortnite", "play_id": "com.epicgames.fortnite", "apple_id": "1261357853"},
+    {"name": "Minecraft", "play_id": "com.mojang.minecraftpe", "apple_id": "479516143"}
+  ],
+  "subreddits": [
+    "AndroidGaming", "iosgaming", "MobileGaming", "gachagaming",
+    "PokemonGo", "ClashOfClans", "ClashRoyale", "BrawlStars",
+    "Genshin_Impact", "CallOfDutyMobile", "PUBGMobile",
+    "MobileLegendsGame", "DiabloImmortal", "HonkaiStarRail"
+  ],
+  "search_terms": ["top mobile games 2026", "new mobile games", "popular mobile games"],
+  "reddit_max_per_sub": 50,
+  "report_threshold": 10,
+  "api_keys": {
+    "supercell_api_key": "",
+    "reddit_client_id": "",
+    "reddit_client_secret": ""
+  },
+  "sources": {}
+}

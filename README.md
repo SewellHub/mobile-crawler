@@ -91,3 +91,8 @@ Add entries to `mobile_games` in `config/settings.json`:
 ```
 
 Find the Play ID from the Google Play URL and the Apple ID from the App Store URL.
+
+## Architecture
+
+![GameGrip Architecture Map](docs/architecture-map.png)
+
